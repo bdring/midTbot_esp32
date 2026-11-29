@@ -13,6 +13,10 @@ The machine is controlled by a unique H-bot configuration, that uses a single be
 
 The project is open source (Creative commons 4.0 Attribution - Share Alike) and all the files are in this Githob repo. Assembly instructions [are here](https://github.com/bdring/midTbot_esp32/wiki/Assembly-Instructions). If you have questions, please ask them by opening an issue in this repo.
 
+### Hardware Upgrades
+
+- **0.96" I2C OLED Display + FluidNC Config:** See [Docs/hardware_upgrade_oled.md](Docs/hardware_upgrade_oled.md), printable cover [STL/midt_esp32_cover_V2_oled.stl](STL/midt_esp32_cover_V2_oled.stl), and [Firmware/midtbot_esp32_v2_oled.yaml](Firmware/midtbot_esp32_v2_oled.yaml).
+
 ### Check it out on GrabCad
 
 Click on image for interactive viewer in browser.
